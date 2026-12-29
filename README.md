@@ -30,7 +30,7 @@ Each top-level folder is a Stow package that mirrors `$HOME`.
 
 | Package | Links to | What it is |
 | --- | --- | --- |
-| `zsh` | `~/.config/zsh/personal.zsh`, `~/.p10k.zsh` | Oh My Zsh, Powerlevel10k, aliases, mise activation |
+| `zsh` | `~/.config/zsh/personal.zsh`, `~/.p10k.zsh` | Oh My Zsh, Powerlevel10k, completions, autosuggestions, aliases, mise activation |
 | `zsh-base` | `~/.zshrc` | Minimal base, linked only when no `~/.zshrc` exists |
 | `git` | `~/.gitconfig` | Personal identity; includes the machine-local file |
 | `cmux` | `~/.config/cmux/cmux.json`, `~/.config/ghostty/config` | cmux shortcuts and settings, plus the Ghostty-format file cmux reads for fonts, theme and terminal keys |
